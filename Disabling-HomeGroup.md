@@ -5,7 +5,7 @@ HomeGroup can be disabled without any side effects.
 + It is **important** that you leave your current home group first (if you've created / joined one) or else HomeGroup wont disable.
 + When performing Windows updates, certain updates may re-enable HomeGroup.
 
-### Oh, no! I didn't leave my home group!
+### Oh, no! I forgot to leave my home group!
 1. Open a privileged command prompt window
 2. Type in `sc config "HomeGroupProvider" start= auto`
 3. Now to enable the service type in `sc start "HomeGroupProvider"`, this re-enable HomeGroup
