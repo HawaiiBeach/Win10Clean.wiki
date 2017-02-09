@@ -6,7 +6,6 @@ HomeGroup can be disabled without any side effects.
 + When performing Windows updates, certain updates may re-enable HomeGroup.
 
 ### Oh, no! I forgot to leave my home group!
-Fix:
 1. Open a privileged command prompt window
 2. Type in `sc config "HomeGroupProvider" start= auto`
 3. Now to enable the service type in `sc start "HomeGroupProvider"`, this re-enables HomeGroup
