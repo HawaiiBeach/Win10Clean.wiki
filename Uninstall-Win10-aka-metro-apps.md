@@ -1,5 +1,6 @@
-# About
+![Image preview](http://i.imgur.com/cih36BG.png)
 
+# About
 The `Uninstall Win10 / metro apps` section can be used to uninstall unwanted apps from the Windows Store.
 Select the app you want to uninstall using the list box and select the bin icon in order to uninstall it.
 
