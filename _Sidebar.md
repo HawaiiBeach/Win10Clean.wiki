@@ -1,8 +1,5 @@
 # Home
-* [Cleanup context menu](Cleanup-context-menu)
-* [Disabling HomeGroup](Disabling-HomeGroup)
-* [Uninstall Win10 / metro apps](Uninstall-Win10-aka-metro-apps)
-
+Welcome to the wiki! Many things are still missing, so feel free to contributate.
 # Features
 * [Revert explorer to Win7 style](https://github.com/ElPumpo/Win10Clean/wiki/Revert-explorer-to-Win7-style)
 * [Disabling HomeGroup](https://github.com/ElPumpo/Win10Clean/wiki/Disabling-HomeGroup)
