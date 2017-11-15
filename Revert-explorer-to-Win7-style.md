@@ -6,3 +6,5 @@ This feature is mostly doing changes related to Explorer, that gets back the Win
 * Adds explorer on the start menu
 * Hides OneDrive popups in explorer
 * Hides My People from taskbar
+
+before-after images todo
