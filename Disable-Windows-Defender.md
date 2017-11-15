@@ -2,4 +2,5 @@ Do you have another anti-virus program and want to ditch Defender? Look no furth
 
 ### Features
 * Disables defender using a simple registry key
-* Removes all the tray icons
+* Removes tray icons and startup executables
+* Removes defender from context menu
