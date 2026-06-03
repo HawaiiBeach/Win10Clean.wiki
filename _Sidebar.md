@@ -2,5 +2,10 @@
 Welcome to the wiki! Many things are still missing, so feel free to contributate.
 
 ## Features
-* [Revert explorer to Win7 style](https://github.com/ElPumpo/Win10Clean/wiki/Revert-explorer-to-Win7-style)
 * [Cleanup context menu](https://github.com/ElPumpo/Win10Clean/wiki/Cleanup-context-menu)
+* [Disable Xbox Game Bar](https://github.com/ElPumpo/Win10Clean/wiki/Disable-Xbox-Game-Bar)
+* [Don't reinstall modern apps](https://github.com/ElPumpo/Win10Clean/wiki/Don't-reinstall-modern-apps)
+* [Revert explorer to Win7 style](https://github.com/ElPumpo/Win10Clean/wiki/Revert-explorer-to-Win7-style)
+* [Uninstall Edge](https://github.com/ElPumpo/Win10Clean/wiki/Uninstall-Edge)
+* [Uninstall OneDrive](https://github.com/ElPumpo/Win10Clean/wiki/Uninstall-OneDrive)
+* [Uninstall Native Apps](https://github.com/ElPumpo/Win10Clean/wiki/Uninstall-Native-Apps)
