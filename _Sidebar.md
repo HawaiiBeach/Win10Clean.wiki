@@ -1,6 +1,3 @@
-## Sidebar
-Welcome to the wiki! Many things are still missing, so feel free to contributate.
-
 ## Features
 * [Cleanup context menu](https://github.com/ElPumpo/Win10Clean/wiki/Cleanup-context-menu)
 * [Disable Xbox Game Bar](https://github.com/ElPumpo/Win10Clean/wiki/Disable-Xbox-Game-Bar)
