@@ -1,4 +1,6 @@
-[Wiki Home](https://github.com/ElPumpo/Win10Clean/wiki)
+* [Wiki Home](https://github.com/ElPumpo/Win10Clean/wiki)
+* [Win10Clean Home](https://github.com/ElPumpo/Win10Clean)
+* [Download Page](https://github.com/ElPumpo/Win10Clean/releases)
 
 ## Features
 * [Cleanup context menu](https://github.com/ElPumpo/Win10Clean/wiki/Cleanup-context-menu)
