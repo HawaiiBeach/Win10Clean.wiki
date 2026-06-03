@@ -1,0 +1,1 @@
+OneDrive is bloatware that was introduced in Windows 8. It also disables all context-menu related entries, and removes all leftover files.
