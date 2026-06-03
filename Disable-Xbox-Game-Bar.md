@@ -1,0 +1,1 @@
+Bloatware introduced in Windows 10, constantly running background services for no apparent reason.
