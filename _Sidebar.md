@@ -1,3 +1,5 @@
+[Wiki Home](https://github.com/ElPumpo/Win10Clean/wiki)
+
 ## Features
 * [Cleanup context menu](https://github.com/ElPumpo/Win10Clean/wiki/Cleanup-context-menu)
 * [Disable Xbox Game Bar](https://github.com/ElPumpo/Win10Clean/wiki/Disable-Xbox-Game-Bar)
