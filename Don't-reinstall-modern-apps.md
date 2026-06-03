@@ -1,0 +1,1 @@
+By default, Windows will automatically re-install apps that come preloaded, when they are uninstalled.
