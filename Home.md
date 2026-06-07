@@ -7,8 +7,13 @@ As the collection grew huge and the changes I wanted to do was complicated to im
 The Native App tab lets you uninstall any app really easily by listing them and letting you select an unlimted amount of apps to delete. Should be noted that some apps are impossible to uninstall using Win10Clean as they require further actions to fully remove.
 
 ## Features
-- https://github.com/ElPumpo/Win10Clean/wiki/Revert-explorer-to-Win7-style
-- https://github.com/ElPumpo/Win10Clean/wiki/Cleanup-context-menu
+* [Cleanup context menu](https://github.com/ElPumpo/Win10Clean/wiki/Cleanup-context-menu)
+* [Disable Xbox Game Bar](https://github.com/ElPumpo/Win10Clean/wiki/Disable-Xbox-Game-Bar)
+* [Don't reinstall modern apps](https://github.com/ElPumpo/Win10Clean/wiki/Don't-reinstall-modern-apps)
+* [Revert explorer to Win7 style](https://github.com/ElPumpo/Win10Clean/wiki/Revert-explorer-to-Win7-style)
+* [Uninstall Edge](https://github.com/ElPumpo/Win10Clean/wiki/Uninstall-Edge)
+* [Uninstall OneDrive](https://github.com/ElPumpo/Win10Clean/wiki/Uninstall-OneDrive)
+* [Uninstall Native Apps](https://github.com/ElPumpo/Win10Clean/wiki/Uninstall-Native-Apps)
 
 ## Screenshots
 
